@@ -19,7 +19,7 @@ This project was built for the Kaggle competition **CEN 352 – [SWE] Student Pe
 | **Validation** | 5-fold Stratified K-Fold |
 | **Final model** | 50/50 average of LightGBM and XGBoost probabilities |
 | **Baseline** | Logistic Regression, macro F1 = 0.8309 |
-| **Final Kaggle score** | _add your final leaderboard score here_ |
+| **Kaggle score (public leaderboard)** | 0.87433 macro F1 (rank 7, as of 30 Dec 2026) |
 
 ## Pipeline
 
